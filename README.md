@@ -13,8 +13,8 @@ Unlike standard benchmark evaluations that introduce temporal data leakage via r
  
 ### Datasets Evaluated
 The project uses two multi-label legal text classification benchmarks:
-*   **UK-LEX (UK-LEX-18):** Acts of UK Parliament (1950–2018)
-*   **EUR-LEX (EUR-LEX-21):** EU statutory legislation (1990–2019)
+*   **UK-LEX (UK-LEX-18):** Acts of UK Parliament (1975–2018)
+*   **EUR-LEX (EUR-LEX-21):** EU statutory legislation (1958–2016)
 
 ### Evaluated Architectures
 *   **Fine-tuned Encoders:** `Legal-BERT` and `Legal-BERT-LWAN` (with and without Spectral Decoupling).
